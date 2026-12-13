@@ -1,5 +1,7 @@
-# Madrasa Ayesha Niswan Trust
+# Madrasa Ayesha Niswan Trust, Ongole
 
-An eight-page static site in English, Urdu and Telugu. GitHub Pages publishes from main at the repository root. For a local preview, serve this folder with a static HTTP server, for example `python -m http.server 8080`.
+GitHub Pages copy of the trust's public Netlify website, with the original design, multilingual pages, and public artwork. Static Pages deployment from main, repository root.
 
-Text and translations: assets/site-data.js. Admissions only prepares a local draft; nothing is submitted or saved. Office contacts, account details and approved campus photos are not included in this preview.
+The page copy preserves the published bank/contact information as displayed by the original. The admissions and donation forms prepare an editable draft for the same published office WhatsApp number. No PHP, payment gateway, private data, or automatic submission is included. The site is not an official payment processor and does not take payments directly.
+
+Preview locally with a static HTTP server. GitHub Pages links use directory routes.
